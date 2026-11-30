@@ -3,7 +3,17 @@
 A templates-only [Ludus source](https://docs.ludus.cloud/docs/using-ludus/sources)
 with the Packer templates used by the
 [awesome-ludus](https://github.com/dotknewt/awesome-ludus) blueprints.
-Each directory under `templates/` is a self-contained Ludus template.
+Each directory under `templates/` is one Ludus template.
+
+## Prerequisites
+
+`no-commando-vm` and `no-flare-vm` run Bad Sector Labs roles during the build.
+Add those roles as the Ludus user that builds the templates first:
+
+```sh
+ludus ansible role add badsectorlabs.ludus_commandovm
+ludus ansible role add badsectorlabs.ludus_flarevm
+```
 
 ## Quick start
 
@@ -15,9 +25,17 @@ ludus source add https://github.com/dotknewt/ludus-templates --all
 ludus templates build
 ```
 
+To install and build only some templates:
+
+```sh
+ludus source add https://github.com/dotknewt/ludus-templates \
+  --templates no-debian-13-x64-server-template,no-windows-server-2022-x64-template
+ludus templates build -n no-windows-server-2022-x64-template
+```
+
 Run `ludus source add https://github.com/dotknewt/ludus-templates` without
-`--all` to pick templates interactively. Pin an immutable revision with
-`--ref <commit-sha>`.
+`--all` or `--templates` to pick templates interactively. Pin an immutable
+revision with `--ref <commit-sha>`.
 
 Blueprints reference a template by its Packer `vm_name`, not by its
 directory name.
