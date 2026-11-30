@@ -65,6 +65,7 @@ keep their original names.
 | `windows-11-25h2-x64-us-enterprise` | `windows-11-25h2-x64-us-enterprise-template` |
 | `windows-server-2019-x64-no-standard-unpatched` | `windows-server-2019-x64-no-standard-unpatched-template` |
 | `windows-server-2022-x64-no-standard` | `windows-server-2022-x64-no-standard-template` |
+| `windows-server-2025-x64-no-standard` | `windows-server-2025-x64-no-standard-template` |
 | `windows-server-2025-x64-no-standard-tpm` | `windows-server-2025-x64-no-standard-tpm-template` |
 
 ## History
