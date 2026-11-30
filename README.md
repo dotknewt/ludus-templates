@@ -43,9 +43,9 @@ directory name.
 ## Templates
 
 Names follow `<os>-<release>-<arch>-<locale>-<role/edition>[-<extra>...]`;
-the locale is the keyboard layout. Linux templates carry the major release
-only and track its latest point release. `no-commando-vm` and `no-flare-vm`
-keep their original names.
+the locale is the keyboard layout; templates default to Norwegian (`no`).
+Linux templates carry the major release only and track its latest point
+release. `no-commando-vm` and `no-flare-vm` keep their original names.
 
 | Directory | Template name (`vm_name`) |
 |---|---|
@@ -60,9 +60,7 @@ keep their original names.
 | `windows-11-22h2-x64-no-enterprise` | `windows-11-22h2-x64-no-enterprise-template` |
 | `windows-11-23h2-x64-no-enterprise` | `windows-11-23h2-x64-no-enterprise-template` |
 | `windows-11-24h2-x64-no-enterprise-tpm` | `windows-11-24h2-x64-no-enterprise-tpm-template` |
-| `windows-11-24h2-x64-us-enterprise-tpm` | `windows-11-24h2-x64-us-enterprise-tpm-template` |
 | `windows-11-25h2-x64-no-enterprise` | `windows-11-25h2-x64-no-enterprise-template` |
-| `windows-11-25h2-x64-us-enterprise` | `windows-11-25h2-x64-us-enterprise-template` |
 | `windows-server-2019-x64-no-standard-unpatched` | `windows-server-2019-x64-no-standard-unpatched-template` |
 | `windows-server-2022-x64-no-standard` | `windows-server-2022-x64-no-standard-template` |
 | `windows-server-2025-x64-no-standard` | `windows-server-2025-x64-no-standard-template` |
