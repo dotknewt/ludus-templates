@@ -29,8 +29,8 @@ To install and build only some templates:
 
 ```sh
 ludus source add https://github.com/dotknewt/ludus-templates \
-  --templates no-debian-13-x64-server-template,no-windows-server-2022-x64-template
-ludus templates build -n no-windows-server-2022-x64-template
+  --templates debian-13-x64-no-server-template,windows-server-2022-x64-no-standard-template
+ludus templates build -n windows-server-2022-x64-no-standard-template
 ```
 
 Run `ludus source add https://github.com/dotknewt/ludus-templates` without
@@ -42,28 +42,30 @@ directory name.
 
 ## Templates
 
+Names follow `<os>-<release>-<arch>-<locale>-<role/edition>[-<extra>...]`;
+the locale is the keyboard layout. Linux templates carry the major release
+only and track its latest point release. `no-commando-vm` and `no-flare-vm`
+keep their original names.
+
 | Directory | Template name (`vm_name`) |
 |---|---|
+| `debian-13-x64-no-server` | `debian-13-x64-no-server-template` |
+| `kali-rolling-x64-no-desktop` | `kali-rolling-x64-no-desktop-template` |
 | `no-commando-vm` | `no-commando-vm-template` |
-| `no-debian-13-x64-server` | `no-debian-13-x64-server-template` |
 | `no-flare-vm` | `no-flare-vm-template` |
-| `no-kali-2024.4-x64-desktop` | `no-kali-2024.4-x64-desktop-template` |
-| `no-kali-2026.2-x64-desktop` | `no-kali-2026.2-x64-desktop-template` |
-| `no-ubuntu-24.04.2-x64-desktop` | `no-ubuntu-24.04.2-x64-desktop-template` |
-| `no-ubuntu-24.04.2-x64-server` | `no-ubuntu-24.04.2-x64-server-template` |
-| `no-ubuntu-26.04.1-x64-desktop` | `no-ubuntu-26.04.1-x64-desktop-template` |
-| `no-ubuntu-26.04.1-x64-server` | `no-ubuntu-26.04.1-x64-server-template` |
-| `no-windows-11-22h2-x64-enterprise` | `no-windows-11-22h2-x64-enterprise-template` |
-| `no-windows-11-23h2-x64-enterprise` | `no-windows-11-23h2-x64-enterprise-template` |
-| `no-windows-11-24h2-x64-enterprise-tpm` | `no-windows-11-24h2-x64-enterprise-tpm-template` |
-| `no-windows-11-25h2-x64-enterprise` | `no-windows-11-25h2-x64-enterprise-template` |
-| `no-windows-server-2019-x64-no-security-updates` | `no-windows-server-2019-x64-no-security-updates-template` |
-| `no-windows-server-2022-x64` | `no-windows-server-2022-x64-template` |
-| `no-windows-server-2025-x64-tpm` | `no-windows-server-2025-x64-tpm-template` |
-| `no-wintest` | `no-wintest-template` |
-| `win2025-server-x64-us-standard` | `win2025-server-x64-us-standard-template` |
-| `windows-11-24h2-x64-enterprise-tpm-us` | `windows-11-24h2-x64-enterprise-tpm-us-template` |
-| `windows-11-25h2-x64-enterprise-us` | `windows-11-25h2-x64-enterprise-us-template` |
+| `ubuntu-24.04-x64-no-desktop` | `ubuntu-24.04-x64-no-desktop-template` |
+| `ubuntu-24.04-x64-no-server` | `ubuntu-24.04-x64-no-server-template` |
+| `ubuntu-26.04-x64-no-desktop` | `ubuntu-26.04-x64-no-desktop-template` |
+| `ubuntu-26.04-x64-no-server` | `ubuntu-26.04-x64-no-server-template` |
+| `windows-11-22h2-x64-no-enterprise` | `windows-11-22h2-x64-no-enterprise-template` |
+| `windows-11-23h2-x64-no-enterprise` | `windows-11-23h2-x64-no-enterprise-template` |
+| `windows-11-24h2-x64-no-enterprise-tpm` | `windows-11-24h2-x64-no-enterprise-tpm-template` |
+| `windows-11-24h2-x64-us-enterprise-tpm` | `windows-11-24h2-x64-us-enterprise-tpm-template` |
+| `windows-11-25h2-x64-no-enterprise` | `windows-11-25h2-x64-no-enterprise-template` |
+| `windows-11-25h2-x64-us-enterprise` | `windows-11-25h2-x64-us-enterprise-template` |
+| `windows-server-2019-x64-no-standard-unpatched` | `windows-server-2019-x64-no-standard-unpatched-template` |
+| `windows-server-2022-x64-no-standard` | `windows-server-2022-x64-no-standard-template` |
+| `windows-server-2025-x64-no-standard-tpm` | `windows-server-2025-x64-no-standard-tpm-template` |
 
 ## History
 
