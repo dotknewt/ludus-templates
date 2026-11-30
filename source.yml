@@ -1,0 +1,7 @@
+manifest_version: 1
+name: "dotknewt ludus-templates"
+description: "Packer templates for the dotknewt awesome-ludus blueprints"
+authors:
+  - "dotknewt"
+homepage: https://github.com/dotknewt/ludus-templates
+license: AGPL-3.0-or-later
