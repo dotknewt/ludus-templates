@@ -5,6 +5,18 @@ with the Packer templates used by the
 [awesome-ludus](https://github.com/dotknewt/awesome-ludus) blueprints.
 Each directory under `templates/` is one Ludus template.
 
+The template files live in
+[dotknewt/ludus-template-files](https://github.com/dotknewt/ludus-template-files),
+mounted here as a git submodule at `templates/`. Ludus fetches submodules when
+it registers a source. For a working copy, clone with submodules:
+
+```sh
+git clone --recurse-submodules https://github.com/dotknewt/ludus-templates
+```
+
+Change a template in that repository, then update the pointer here with
+`git submodule update --remote templates` and commit it.
+
 ## Prerequisites
 
 `no-commando-vm` and `no-flare-vm` run Bad Sector Labs roles during the build.
@@ -70,6 +82,8 @@ release. `no-commando-vm` and `no-flare-vm` keep their original names.
 
 This repository was split from `dotknewt/awesome-ludus` at commit `a057f78`,
 keeping the history of `templates/`.
+On 2026-12-03 the template files moved, with their history, to
+`dotknewt/ludus-template-files`.
 
 ## License
 
