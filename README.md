@@ -12,6 +12,14 @@ it registers a source.
 
 ## Quick start
 
+Two templates fail to build until a role has been added first. Read their
+guides before building them:
+[no-commando-vm](https://github.com/dotknewt/ludus-template-files/blob/main/no-commando-vm/README.md)
+and
+[no-flare-vm](https://github.com/dotknewt/ludus-template-files/blob/main/no-flare-vm/README.md).
+The Guide column in the [template table](#templates) links every template
+that has its own instructions.
+
 ```sh
 # Register the source and install all of its templates
 ludus source add https://github.com/dotknewt/ludus-templates --all
@@ -34,10 +42,6 @@ revision with `--ref <commit-sha>`.
 
 Blueprints reference a template by its Packer `vm_name`, not by its
 directory name.
-
-Some templates need more than the commands above, such as a role that must be
-added before the build. That is stated in the template's own README, linked
-in the table below. Read it before building the template.
 
 ## Templates
 
