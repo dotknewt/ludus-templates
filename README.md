@@ -14,9 +14,9 @@ it registers a source.
 
 Two templates fail to build until a role has been added first. Read their
 guides before building them:
-[no-commando-vm](https://github.com/dotknewt/ludus-template-files/blob/main/no-commando-vm/README.md)
+[flarevm-no](https://github.com/dotknewt/ludus-template-files/blob/main/flarevm-no/README.md)
 and
-[no-flare-vm](https://github.com/dotknewt/ludus-template-files/blob/main/no-flare-vm/README.md).
+[no-commando-vm](https://github.com/dotknewt/ludus-template-files/blob/main/no-commando-vm/README.md).
 The Guide column in the [template table](#templates) links every template
 that has its own instructions.
 
@@ -48,14 +48,14 @@ directory name.
 Names follow `<os>-<release>-<arch>-<locale>-<role/edition>[-<extra>...]`;
 the locale is the keyboard layout; templates default to Norwegian (`no`).
 Linux templates carry the major release only and track its latest point
-release. `no-commando-vm` and `no-flare-vm` keep their original names.
+release. `no-commando-vm` keeps its original name.
 
 | Directory | Template name (`vm_name`) | Guide |
 |---|---|---|
 | `debian-13-x64-no-server` | `debian-13-x64-no-server-template` | - |
+| `flarevm-no` | `flarevm-no-template` | [README](https://github.com/dotknewt/ludus-template-files/blob/main/flarevm-no/README.md) |
 | `kali-rolling-x64-no-desktop` | `kali-rolling-x64-no-desktop-template` | - |
 | `no-commando-vm` | `no-commando-vm-template` | [README](https://github.com/dotknewt/ludus-template-files/blob/main/no-commando-vm/README.md) |
-| `no-flare-vm` | `no-flare-vm-template` | [README](https://github.com/dotknewt/ludus-template-files/blob/main/no-flare-vm/README.md) |
 | `ubuntu-24.04-x64-no-desktop` | `ubuntu-24.04-x64-no-desktop-template` | - |
 | `ubuntu-24.04-x64-no-server` | `ubuntu-24.04-x64-no-server-template` | - |
 | `ubuntu-26.04-x64-no-desktop` | `ubuntu-26.04-x64-no-desktop-template` | - |
